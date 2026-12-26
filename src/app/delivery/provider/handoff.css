@@ -1,0 +1,74 @@
+@media (max-width:620px){.delivery-nav nav a:nth-last-child(3),.delivery-nav nav i:nth-child(2){display:none}}
+.delivery-hero .delivery-copy{width:49%;padding-block:clamp(32px,3.2vw,55px)}
+.delivery-hero .delivery-photo img{object-fit:cover;object-position:42% 44%}
+.delivery-copy .provider-intro h1{font-size:clamp(34px,3.55vw,58px);text-wrap:balance}
+.delivery-copy .provider-intro>p{max-width:27em;line-height:2.05}
+.provider-actions{margin-block:24px 15px;gap:13px;flex-wrap:wrap}
+.provider-actions .gold-btn,.provider-actions .steps-link{min-height:54px;height:auto;padding:12px 23px;display:inline-flex;align-items:center;gap:12px;font-size:16px;white-space:nowrap;border-radius:13px}
+.provider-actions .gold-btn{font-weight:830;box-shadow:inset 0 1px #fff2bb,0 6px 26px #e79b2017}
+.provider-actions .gold-btn svg{transform:scaleX(-1)}
+.provider-actions .steps-link{font-size:15px}
+.provider-privacy{display:flex;gap:9px;align-items:flex-start;max-width:478px}
+.provider-privacy svg{color:#d6b072;margin-top:5px}
+.delivery-copy .provider-privacy p{font-size:14px;line-height:1.95;color:#c4b59f;max-width:none}
+.provider-intro .notice,.provider-result .notice{margin-top:9px}
+.provider-intro .release-shortcuts{gap:21px}
+.provider-intro .release-shortcuts .install-jump{font-weight:600;font-size:14px;margin-top:17px}
+.provider-tools,.owner-download{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(36px,6vw,100px);align-items:start;padding-block:clamp(34px,3.25vw,56px)}
+.provider-tools h2{display:flex;align-items:center;gap:11px;font-weight:790;font-size:clamp(19px,1.58vw,25px)}
+.provider-tools h2 svg,.host-path>svg{color:var(--gold)}
+.provider-tools p,.owner-download p{font-size:15px;line-height:2.05;color:#cebfac;margin-top:8px}
+.provider-tools bdi{direction:ltr;color:#f9dfac;overflow-wrap:anywhere}
+.coordination-part{scroll-margin-top:20px}
+.message-box{display:grid;gap:11px;margin-top:16px;grid-template-columns:minmax(0,1fr)}
+.message-box textarea{width:100%;padding:14px 17px;font:450 15px/1.92 var(--body);border:1px solid #dcb56f47;background:#0b090768;color:#f2eade;border-radius:13px;resize:vertical;min-height:109px;overflow-wrap:anywhere;outline:none;scrollbar-width:thin;white-space:pre-wrap;unicode-bidi:plaintext;text-align:start}
+.message-box textarea:focus{border-color:#e1b666;box-shadow:0 0 0 3px #e8b4550c}
+.message-box small{font-size:13px;line-height:1.8;color:#c6b597}
+.coordination{grid-template-columns:auto minmax(0,1fr);align-items:center;gap:15px}
+.coordination textarea{grid-column:1/-1;line-height:1.85;background:#211a14c9;min-height:136px}
+.coordination .outline-btn{padding:9px 16px;font-size:14px;min-height:42px;border-radius:11px}
+.project-path{padding:23px 27px;border:1px solid var(--edge);border-radius:20px;background:linear-gradient(130deg,#241e17,#1d160f 85%);box-shadow:0 10px 50px #09060422}
+.project-path h2{font-size:20px}
+.project-path p{font-size:14.5px;line-height:2.05}
+.host-path{display:flex;align-items:center;gap:10px;margin:16px 0;background:#0c09077a;border:1px solid var(--edge);border-radius:12px;padding:14px 15px;min-width:0}
+.host-path code{font-family:var(--body);color:#ffde96;font-weight:600;font-size:15px;user-select:all;overflow-wrap:anywhere;cursor:text;line-height:1.6}
+.host-path small{font-size:12px;white-space:nowrap;color:var(--caption);margin-inline-start:auto}
+.host-instruction{display:inline-flex;align-items:center;gap:7px;margin-top:13px;color:var(--gold-light);font-size:14px;font-weight:610}
+.owner-download{align-items:center;grid-template-columns:minmax(0,1fr) auto;gap:30px;border-block:1px solid var(--edge);padding-block:29px;scroll-margin-top:14px}
+.owner-download h2{font-size:20px}
+.owner-download .release-actions{margin-top:0}
+.owner-download .package-meta{margin-top:13px}
+.owner-download .primary-package .file-link,.owner-download .native-download{height:48px;font-size:15px;min-width:0;padding-inline:18px}
+.provider-result .provider-clock{display:flex;align-items:center;gap:8px;color:#dfcda9;font-size:15px}
+.provider-clock bdi{font-size:16px;font-weight:770;color:var(--gold-light);font-family:var(--display);font-variant-numeric:tabular-nums}
+.provider-result h1{font-size:clamp(28px,2.7vw,43px);margin-block:6px 4px}
+.delivery-copy .provider-result p{font-size:16px;line-height:1.9;max-width:none}
+.provider-result .message-box{margin-top:15px}
+.provider-result textarea{font-size:15px;direction:rtl;line-height:1.8;min-height:210px}
+.provider-result .gold-btn{min-height:47px}
+.stop-installer{font-size:14px;color:var(--gold-light);margin-top:11px;font-weight:600;display:inline-flex;align-items:center;gap:7px;text-decoration:underline;text-underline-offset:4px}
+.provider-end>svg{color:var(--gold);margin-bottom:14px}
+.provider-end .outline-btn{margin-top:20px}
+@media(max-width:1100px){.provider-tools{gap:36px}.project-path{padding:21px}.host-path{padding:12px}.host-path code{font-size:14px}.provider-actions .gold-btn,.provider-actions .steps-link{padding-inline:18px}}
+@media(max-width:930px){.provider-tools{gap:23px}.provider-actions{gap:9px}.provider-actions .gold-btn,.provider-actions .steps-link{min-height:48px;font-size:14px;padding-inline:15px;gap:8px}.delivery-copy .provider-intro h1{font-size:clamp(28px,3.7vw,36px)}.delivery-copy .provider-privacy p{font-size:13px}.provider-tools h2,.project-path h2{font-size:18px}.project-path{padding:19px 17px}.host-path{flex-wrap:wrap;padding:11px 12px;gap:4px 9px}.host-path small{margin:0;padding-right:27px;flex-basis:100%}.coordination{grid-template-columns:minmax(0,1fr);gap:10px}.owner-download{grid-template-columns:1fr;gap:18px}.owner-download .primary-package .file-link,.owner-download .native-download{font-size:14px}}
+@media(max-width:740px){.delivery-hero .delivery-copy{width:52%;padding-block:26px}.provider-tools{grid-template-columns:1fr;padding-block:28px}.provider-actions .gold-btn,.provider-actions .steps-link{min-height:45px;padding:10px 12px;font-size:13px}.provider-intro .release-shortcuts .install-jump{font-size:13px}.delivery-copy .provider-intro h1{font-size:25px}.provider-actions{margin-block:18px 11px}.delivery-copy .provider-result p{font-size:14px}.host-path small{margin-inline-start:auto;flex-basis:auto;padding-right:0}}
+@media(max-width:620px){
+ .delivery-hero .delivery-copy{width:100%;padding-block:clamp(168px,53vw,263px) 28px}
+ .delivery-hero .delivery-photo{height:clamp(197px,60vw,310px);mask-image:linear-gradient(180deg,#000 0 55%,#000b 70%,transparent);-webkit-mask-image:linear-gradient(180deg,#000 0 55%,#000b 70%,transparent)}
+ .delivery-hero .delivery-photo img{object-position:47% 43%}
+ .provider-intro,.provider-result{display:flex;flex-direction:column;align-items:center;width:100%}
+ .delivery-copy .provider-intro h1{font-size:clamp(28px,7.1vw,36px);margin-block:7px 4px}
+ .provider-actions{width:100%}
+ .provider-actions .gold-btn,.provider-actions .steps-link{font-size:14px;min-height:49px;padding-inline:15px}
+ .provider-privacy{text-align:right;max-width:370px}
+ .provider-intro .release-shortcuts{justify-content:center;gap:22px}
+ .provider-result .message-box{width:100%}
+ .provider-result .message-box textarea,.coordination textarea{font-size:16px;text-align:start}
+ .coordination textarea{min-height:170px}.coordination .outline-btn{justify-self:stretch}
+ .provider-tools p,.owner-download p{font-size:14px}.owner-download .release-actions{justify-content:flex-start}.owner-download .primary-package .package-meta{justify-content:flex-start}
+ .owner-download h2{font-size:18px}.provider-end>svg{margin-inline:auto}
+ .host-path{gap:3px 8px}.host-path code{font-size:13.5px}.host-path small{font-size:11px}
+}
+@media(max-width:390px){.provider-actions .gold-btn,.provider-actions .steps-link{font-size:13.5px;gap:7px;min-height:47px;padding-inline:12px}.provider-privacy{padding-inline:3px}.host-path small{margin-inline-start:27px}.host-path{align-items:flex-start}.owner-download .primary-package .file-link,.owner-download .native-download{padding-inline:12px;font-size:13px;gap:7px}.provider-privacy svg{display:none}.delivery-copy .provider-privacy p{text-align:center}.delivery-copy .provider-intro>p{font-size:14px}}
+@media(max-width:355px){.provider-actions .steps-link svg{display:none}.provider-actions .gold-btn,.provider-actions .steps-link{font-size:13px;min-height:44px;padding:9px}.host-path{padding:10px 8px}.host-path code{font-size:12.5px}.provider-tools h2{font-size:17px}}
+@media(scripting:none){.js-copy{display:none}}

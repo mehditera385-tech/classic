@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 94" fill="none">
+  <defs>
+    <linearGradient id="foil" x1="8" y1="12" x2="92" y2="82" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#b87b28"/><stop offset=".24" stop-color="#fff1ae"/><stop offset=".43" stop-color="#f8c866"/><stop offset=".65" stop-color="#dda041"/><stop offset=".86" stop-color="#ffeb99"/><stop offset="1" stop-color="#be8127"/>
+    </linearGradient>
+  </defs>
+  <path d="M50 1 53 7 61 10 53 13 50 20 47 13 39 10 47 7Z" fill="url(#foil)"/>
+  <path d="M40 14C29 19 15 21 10 22L10 50C10 66 20 79 38 86L38 81C22 72 15 62 15 49V26C24 24 34 21 43 17ZM60 14C71 19 85 21 90 22L90 50C90 66 80 79 62 86L62 81C78 72 85 62 85 49V26C76 24 66 21 57 17Z" fill="url(#foil)"/>
+  <path d="M21 52V31L42 23M79 52V31L58 23" stroke="url(#foil)" stroke-width="1.7"/>
+  <path fill="url(#foil)" d="M25 69H31V46a19 19 0 1 1 38 0V69H75V73H57V69H64V46a14 14 0 0 0-28 0V69H40V73H25Z"/>
+  <path fill="url(#foil)" fill-rule="evenodd" d="M39 46a11 11 0 0 1 22 0V67H58V45L39 50ZM40 52 55 47V82L40 76ZM44 64a1.45 1.7 0 1 0 0 .01Z"/>
+  <path d="M21 60h6M73 60h6M34 77h5M57 77h9" stroke="url(#foil)" stroke-width="2.1"/>
+  <path d="M30 78 50 86 70 78 50 93Z" fill="url(#foil)"/>
+</svg>

@@ -1,0 +1,17 @@
+{
+  "guide": {
+    "filename": "START-HERE.html",
+    "bytes": 92514,
+    "sha256": "2b9b6b1aa87e4d78354d7662f55f80240bf0153abce7d8740c2fb55b78f20acb"
+  },
+  "source": {
+    "filename": "classic-door-source.zip",
+    "bytes": 1095488,
+    "sha256": "a571c4599d8b904044c15c9dda0a5eb3835338f3afb7f132e340e7dd5ffcb76c"
+  },
+  "host": {
+    "filename": "classic-door-host.zip",
+    "bytes": 17373288,
+    "sha256": "6f1c16c33065b55df5ea150045bb7c666cd106f18529b7d058827938b4b618b0"
+  }
+}

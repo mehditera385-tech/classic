@@ -1,0 +1,12 @@
+import { redirect } from "next/navigation";
+import { getStore } from "@/lib/server/content";
+import { viewer } from "@/lib/server/identity";
+import { defaults } from "@/lib/store";
+import { Access } from "@/components/member";
+
+export const metadata = {title: "ثبت‌نام"};
+export default async function Register({searchParams}: {searchParams: Promise<{next?: string}>}) {
+  const [user, {settings}, query] = await Promise.all([viewer(), getStore(), searchParams]);
+  if (user?.role === "customer") redirect("/account");
+  return <Access mode="register" destination={query.next} brand={settings.name} photo={settings.hero === defaults.hero ? "/images/entrance.jpg" : settings.hero}/>;
+}

@@ -1,0 +1,54 @@
+.release-shortcuts{display:flex;align-items:center;gap:26px;flex-wrap:wrap}
+.release-shortcuts .install-jump{font-weight:500;font-size:13.5px}
+.release-shortcuts .install-jump:last-child{color:#d0beaa}
+.primary-package .handoff-launch{gap:12px}
+.delivery-copy .package-meta{flex-wrap:wrap}
+.handoff-modal{width:460px;max-height:calc(100dvh - 30px);scrollbar-width:thin;text-align:right}
+.handoff-modal .modal-title{margin-bottom:17px;padding-bottom:13px}
+.handoff-modal .modal-title h2{font-size:20px}
+.handoff-modal .modal-body{padding:23px 26px}
+.handoff-modal .handoff-start,.handoff-modal .handoff-result{display:grid;gap:15px}
+.handoff-modal p,.delivery-copy .handoff-modal p{font-size:15px;line-height:1.9;color:#e8dece;margin:0;max-width:none;text-wrap:pretty}
+.handoff-modal .handoff-title{display:flex;align-items:center;gap:14px}
+.handoff-modal .handoff-title>span{width:48px;height:48px;flex:none;display:grid;place-items:center;border-radius:13px;border:1px solid #ecbe6542;background:#ecbe6512;color:#fac76c}
+.handoff-modal .handoff-title b{font-size:17px}
+.handoff-modal .handoff-title bdi{display:block;color:var(--muted);font-size:14px;line-height:1.4;overflow-wrap:anywhere;text-align:right}
+.handoff-consent{display:flex;gap:9px;border:1px solid #fac97626;border-radius:12px;padding:12px 14px;background:#ffdb8908;align-items:flex-start}
+.handoff-consent svg{color:var(--gold);margin-top:3px}
+.delivery-copy .handoff-modal .handoff-consent p{font-size:14px;color:#e9d7bc}
+.delivery-copy .handoff-modal .handoff-detail,.delivery-copy .handoff-modal .handoff-secret p{font-size:13.5px;color:#cec0ad;line-height:1.85}
+.handoff-back,.cancel-handoff{display:flex;align-items:center;justify-content:center;gap:9px;min-height:34px;text-align:center;color:#ddc5a4;font-weight:560;font-size:14px}
+.handoff-back:hover,.cancel-handoff:hover{color:#ffe7af}
+.handoff-count{display:flex;align-items:center;gap:8px;color:#d8cdbf;font-size:14px}
+.handoff-count svg{color:var(--gold)}
+.handoff-count bdi{margin-inline-start:auto;font-family:var(--display);font-size:17px;color:#ffde92;font-weight:720;font-variant-numeric:tabular-nums}
+.handoff-qr{margin:0 auto;line-height:0;width:174px;overflow:hidden;border-radius:11px;background:white}
+.handoff-qr svg{width:100%;height:auto;display:block}
+.handoff-state{display:flex;gap:12px;color:var(--gold-light);align-items:flex-start}
+.handoff-state strong{display:block;font-size:17px;margin-bottom:3px}
+.handoff-state svg{margin-top:3px}
+.handoff-secret{display:grid;gap:9px;border-top:1px solid var(--edge);padding-top:14px}
+.handoff-secret h3{display:flex;align-items:center;gap:7px;color:#ffda87;font-size:15px;font-weight:740}
+.handoff-modal .notice{margin-top:13px}
+.take-line{display:flex;align-items:center;gap:2px;border-radius:12px;border:1px solid #e0b7634d;background:#0c0a08c9;overflow:hidden;padding:5px;direction:ltr}
+.take-line:focus-within{border-color:var(--gold)}
+.take-line input{background:none;border:0;outline:none;min-width:0;flex:1;width:100%;padding:5px 8px;line-height:1.75;font-size:15px;color:#fbf6ee;cursor:text;text-align:left;font-variant-numeric:tabular-nums;user-select:all}
+.take-line .icon-btn{color:#d9c19f;width:30px;height:32px;flex-shrink:0}
+.take-copy{border-radius:8px;background:#eab45720;color:#ffdb88;font-size:13px;display:inline-flex;align-items:center;justify-content:center;min-height:36px;gap:7px;min-width:90px;padding-inline:10px;white-space:nowrap;direction:rtl;transition:background .18s}
+.take-copy:hover{background:#eab45733}
+.take-copy:focus-visible,.take-line .icon-btn:focus-visible{outline-offset:-1px}
+.delivery-copy .handoff-modal .take-manual{margin-top:6px;font-size:13px;color:var(--gold-light)}
+.file-location{display:flex;justify-content:space-between;align-items:center;gap:25px;border-top:1px solid #e4c89425;padding:30px 0 34px}
+.file-location .outline-btn{flex-shrink:0}
+.file-location h2{font-size:18px;display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.file-location h2 svg{color:var(--gold)}
+.file-location p{font-size:14.5px;color:var(--muted);line-height:2}
+.file-location bdi{color:#ebd8b8;overflow-wrap:anywhere}
+.file-location code{font-size:15px;color:var(--gold-light);user-select:all;overflow-wrap:anywhere;margin:7px 0;display:inline-block;font-family:var(--body)}
+@media(max-width:930px){.primary-package .handoff-launch{font-size:14px;min-width:0;gap:8px}.release-shortcuts{gap:18px}.release-shortcuts .install-jump{font-size:13px}.delivery-copy .package-meta{font-size:12px}}
+@media(max-width:740px){.steps-link.native-download svg{display:none}.primary-package .handoff-launch{font-size:13px}.file-location{display:grid;gap:15px}.release-shortcuts{gap:12px}.release-shortcuts .install-jump{font-size:12px}.delivery-copy .package-meta{gap:6px}.handoff-modal .modal-body{padding:19px}.handoff-modal .modal-title h2{font-size:18px}}
+@media(max-width:620px){.release-shortcuts{justify-content:center;gap:24px}.primary-package .handoff-launch{font-size:15px;min-width:170px}.release-shortcuts .install-jump{font-size:13px}.steps-link.native-download svg{display:block}.delivery-copy .package-meta{gap:8px}.file-location h2{font-size:16px}.file-location p{font-size:14px}}
+@media(max-width:480px){.handoff-modal .handoff-result,.handoff-modal .handoff-start{gap:12px}.handoff-modal .modal-title{margin-bottom:12px;padding-bottom:10px}.handoff-modal .modal-body{padding:15px 16px}.handoff-modal .handoff-title b{font-size:15px}.handoff-modal .handoff-title bdi{font-size:13px}.handoff-qr{width:156px}.handoff-count{font-size:13px}.handoff-count bdi{font-size:16px}.handoff-consent{padding:10px;gap:6px}.delivery-copy .handoff-modal p,.delivery-copy .handoff-modal .handoff-consent p{font-size:14px}.delivery-copy .handoff-modal .handoff-secret p{font-size:13px}.take-line input{font-size:16px}.take-copy{min-width:80px;padding-inline:8px;font-size:13px;gap:5px}}
+@media(max-width:390px){.steps-link.native-download svg{display:none}.primary-package .handoff-launch{font-size:14px;min-width:0;gap:7px}.delivery-copy .package-meta{font-size:12px;gap:6px}.release-shortcuts .install-jump{font-size:12.5px}.handoff-count{font-size:12px}}
+@media(max-width:350px){.primary-package .handoff-launch{font-size:13px}.delivery-copy .package-meta{font-size:11.5px;gap:5px}.release-shortcuts{gap:15px}.take-copy{min-width:65px;font-size:12px}.take-copy svg{display:none}}
+@media(max-height:670px){.handoff-qr{width:138px}.handoff-modal .handoff-result{gap:9px}.handoff-modal .modal-body{padding-block:14px}.handoff-modal .modal-title{margin-bottom:10px;padding-bottom:8px}}

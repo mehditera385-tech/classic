@@ -1,0 +1,94 @@
+name: classic-door
+services:
+  database:
+    image: postgres:17-bookworm
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: classic_store
+      POSTGRES_USER: classic_init
+      POSTGRES_PASSWORD: ${DB_ROOT:?Start with install.sh to create private settings}
+      POSTGRES_INITDB_ARGS: --auth-host=scram-sha-256
+    volumes:
+      - store_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U classic_init -d classic_store"]
+      interval: 5s
+      timeout: 4s
+      retries: 20
+    networks: [storage]
+  prepare:
+    image: node:22-bookworm-slim
+    working_dir: /opt/classic
+    user: node
+    restart: 'no'
+    read_only: true
+    command: ["node", "app.js", "--provision-vps"]
+    environment:
+      DATABASE_URL: postgresql://classic_init:${DB_ROOT}@database:5432/classic_store
+      NEW_SITE_DB_PASSWORD: ${DB_APP:?Missing private settings}
+    volumes:
+      - ./app.js:/opt/classic/app.js:ro
+      - ./bootstrap.cjs:/opt/classic/bootstrap.cjs:ro
+    depends_on:
+      database:
+        condition: service_healthy
+    networks: [storage]
+  site:
+    image: node:22-bookworm-slim
+    working_dir: /opt/classic
+    command: ["node", "app.js"]
+    user: node
+    restart: unless-stopped
+    init: true
+    read_only: true
+    security_opt:
+      - no-new-privileges:true
+    tmpfs:
+      - /tmp:size=96m,mode=1777
+    volumes:
+      - ./runtime:/opt/classic/runtime:ro
+      - ./app.js:/opt/classic/app.js:ro
+      - ./bootstrap.cjs:/opt/classic/bootstrap.cjs:ro
+      - ./migrations:/opt/classic/migrations:ro
+    environment:
+      DATABASE_URL: postgresql://classic_site:${DB_APP}@database:5432/classic_store
+      BIND_HOST: 0.0.0.0
+      SITE_DOMAIN: ${SITE_DOMAIN}
+      PORT: '3000'
+      CLASSIC_SETUP_KEY: ${CLASSIC_SETUP_KEY:-}
+      CLASSIC_OWNER_VERIFIER: ${CLASSIC_OWNER_VERIFIER:-}
+    depends_on:
+      prepare:
+        condition: service_completed_successfully
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3000/api/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 10s
+      start_period: 20s
+      timeout: 6s
+      retries: 10
+    networks: [storage, gateway]
+  web:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    environment:
+      SITE_DOMAIN: ${SITE_DOMAIN:?A valid domain is required}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - certs:/data
+      - caddy_config:/config
+    depends_on:
+      site:
+        condition: service_healthy
+    networks: [gateway]
+networks:
+  storage:
+    internal: true
+  gateway:
+volumes:
+  store_data:
+  certs:
+  caddy_config:
